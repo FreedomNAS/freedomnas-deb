@@ -93,7 +93,7 @@ jobs:
       - name: Check out the community modules
         run: |
           modules=""
-          for repo in freedomnas-containers freedomnas-proxy freedomnas-module-vm; do
+          for repo in freedomnas-containers freedomnas-proxy freedomnas-vm; do
             url="$ORG_URL/$repo.git"
             if [ "$REF" = main ]; then
               ref="$(git ls-remote --tags --refs "$url" 'v*' \
