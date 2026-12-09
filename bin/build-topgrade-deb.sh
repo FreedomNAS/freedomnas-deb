@@ -1,12 +1,12 @@
 #!/bin/sh
 # Build a Debian package of topgrade from its source, without the
-# self-update feature, and drop it into the pool. Needs cargo (Rust 1.88 or
+# self-update feature, and drop it into the pool. Needs cargo (Rust 1.95 or
 # newer) on the PATH.
 #
 #   bin/build-topgrade-deb.sh [version]
 set -eu
 
-VERSION="${1:-17.17.0}"
+VERSION="${1:-18.0.0}"
 ARCH="amd64"
 TARBALL="topgrade-${VERSION}.tar.gz"
 URL="https://github.com/topgrade-rs/topgrade/archive/refs/tags/v${VERSION}.tar.gz"
